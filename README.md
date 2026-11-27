@@ -22,7 +22,7 @@ Administrators now use a **management-only workspace**. They cannot create lost/
 
 **New and edited student reports require publication approval.** Report approval, ownership approval and physical return are separate steps. The release also adds correction requests, student history/access management, a handover queue, campus settings, filtered CSV/PDF summaries and detailed decision history.
 
-## Quick start
+## Quick start.
 
 Install Python 3.11 or newer, extract the ZIP, and open a terminal in the folder containing `run.py`.
 
